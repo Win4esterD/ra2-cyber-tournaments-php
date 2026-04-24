@@ -13,9 +13,12 @@
 
 Эндпоинты:
 
-GET: http://ra2-cyber-tournaments-php.test/api/tournaments/  - Посмотреть все турниры
+GET: http://ra2-cyber-tournaments-php.test/api/tournaments/  - Посмотреть все турниры.
+
 GET: http://ra2-cyber-tournaments-php.test/api/tournaments/{id} - Посмотреть конкретный турнир.
+
 POST: http://ra2-cyber-tournaments-php.test/api/tournaments//tournaments/create-tournament - Создание турнира.
+
 PUT/PATCH: http://ra2-cyber-tournaments-php.test/api/tournaments/{id} - Редактирование турнира.
 
 ## About Laravel
